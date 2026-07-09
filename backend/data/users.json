@@ -1,0 +1,12 @@
+[
+  {
+    "_id": "i2sxwmpzdmr7mzf0d",
+    "createdAt": "2026-07-05T10:16:40.381Z",
+    "updatedAt": "2026-07-05T10:16:40.381Z",
+    "name": "pardhu",
+    "email": "pardhu@gmail.com",
+    "password": "$2a$10$LCvkIj23ucuf3LkeGtsbausUXLqWHhWgFrLDgBKPaFjTnevo0kFiy",
+    "role": "user",
+    "twoFAEnabled": false
+  }
+]

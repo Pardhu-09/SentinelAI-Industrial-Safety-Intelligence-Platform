@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-bg: #020617;
+  --color-cyber-bg-sec: #050816;
+  --color-cyber-card: #0F172A;
+  --color-cyber-cyan: #00E5FF;
+  --color-cyber-purple: #8B5CF6;
+  --color-cyber-danger: #FF1744;
+  --color-cyber-success: #00FF88;
+  --color-cyber-warning: #F59E0B;
+  --color-cyber-border: #1E293B;
+  --color-cyber-glow: rgba(0, 229, 255, 0.15);
+
+  --font-sans: "Inter", "sans-serif";
+  --font-heading: "Space Grotesk", "sans-serif";
+
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-radar-sweep: radarSweep 4s linear infinite;
+  --animate-cyber-glow: cyberGlow 2s ease-in-out infinite alternate;
+
+  @keyframes radarSweep {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+  @keyframes cyberGlow {
+    0% { box-shadow: 0 0 5px rgba(0, 229, 255, 0.2), 0 0 10px rgba(0, 229, 255, 0.1); }
+    100% { box-shadow: 0 0 15px rgba(0, 229, 255, 0.5), 0 0 25px rgba(0, 229, 255, 0.2); }
+  }
+}
+
+@layer base {
+  body {
+    background-color: var(--color-cyber-bg);
+    color: #e2e8f0;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00e5ff;
+}
+
+/* Premium Cybersecurity Visual Styles */
+
+.cyber-grid {
+  background-image: 
+    linear-gradient(rgba(139, 92, 246, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139, 92, 246, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: center center;
+}
+
+.glass-panel {
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-panel-glow {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(0, 229, 255, 0.15);
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.05);
+}
+
+.text-glow-cyan {
+  text-shadow: 0 0 10px rgba(0, 229, 255, 0.6), 0 0 20px rgba(0, 229, 255, 0.2);
+}
+
+.text-glow-purple {
+  text-shadow: 0 0 10px rgba(139, 92, 246, 0.6), 0 0 20px rgba(139, 92, 246, 0.2);
+}
+
+.neon-border-cyan {
+  border-color: rgba(0, 229, 255, 0.3);
+  box-shadow: inset 0 0 8px rgba(0, 229, 255, 0.1), 0 0 8px rgba(0, 229, 255, 0.1);
+}
+
+.neon-border-purple {
+  border-color: rgba(139, 92, 246, 0.3);
+  box-shadow: inset 0 0 8px rgba(139, 92, 246, 0.1), 0 0 8px rgba(139, 92, 246, 0.1);
+}
+
+.neon-border-danger {
+  border-color: rgba(255, 23, 68, 0.3);
+  box-shadow: inset 0 0 8px rgba(255, 23, 68, 0.1), 0 0 8px rgba(255, 23, 68, 0.1);
+}
+
+/* Voice Scan Waveform Animations */
+@keyframes voiceWave {
+  0%, 100% { height: 10%; }
+  50% { height: 100%; }
+}
+
+.wave-bar {
+  animation: voiceWave 1.2s ease-in-out infinite;
+}
+
+/* Ambient glow orb for AI assistant */
+.ai-orb {
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.8) 0%, rgba(0, 229, 255, 0.6) 50%, transparent 70%);
+  filter: blur(10px);
+}
+
+/* Grid columns helper for Spectrogram */
+.grid-cols-40 {
+  grid-template-columns: repeat(40, minmax(0, 1fr));
+}

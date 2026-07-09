@@ -1,0 +1,106 @@
+[
+  {
+    "_id": "wgdme182amr7mzg9h",
+    "createdAt": "2026-07-05T10:16:42.005Z",
+    "updatedAt": "2026-07-05T10:16:42.005Z",
+    "user": "i2sxwmpzdmr7mzf0d",
+    "title": "Digital Arrest Threat - Alleged CBI Officer",
+    "description": "The subject received a high-pressure Skype video call from an individual impersonating a CBI Inspector claiming that a FedEx parcel in the subject's name contained MDMA and passport credentials. Subject was told to stay online in \"digital custody\".",
+    "status": "INVESTIGATING",
+    "riskScore": 95,
+    "threatType": "digital_arrest",
+    "evidence": [
+      "skype_recording_cbi_inspect.mp4",
+      "screenshot_fake_arrest_warrant.png"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-07-05T07:16:42.004Z",
+        "title": "Threat Call Initiated",
+        "description": "Caller spoofed Delhi police numbers and demanded subject transfer to a private video channel.",
+        "tag": "ALERT"
+      },
+      {
+        "timestamp": "2026-07-05T07:46:42.004Z",
+        "title": "Fake Arrest Warrant Sent",
+        "description": "A fake document with government headers was sent via WhatsApp to cause panic.",
+        "tag": "EVIDENCE"
+      },
+      {
+        "timestamp": "2026-07-05T08:16:42.004Z",
+        "title": "Demanded Security deposit",
+        "description": "Requested Rs. 3,50.000 for clearing verification check. Subject hung up and ran scanner.",
+        "tag": "INFO"
+      }
+    ],
+    "callerDetails": {
+      "name": "Inspector Vijay Kumar (Spoofed)",
+      "phone": "+91 98765 43210",
+      "location": "Delhi NCR Region",
+      "allegedAuthority": "CBI"
+    },
+    "connections": [
+      {
+        "source": "Caller Account",
+        "target": "Skype Link",
+        "relationship": "Initiated"
+      },
+      {
+        "source": "Skype Link",
+        "target": "Victim IP",
+        "relationship": "Targeted"
+      },
+      {
+        "source": "Delhi NCR Router",
+        "target": "Caller Account",
+        "relationship": "Hosted"
+      }
+    ]
+  },
+  {
+    "_id": "otc6l2rirmr7mzg9k",
+    "createdAt": "2026-07-05T10:16:42.008Z",
+    "updatedAt": "2026-07-05T10:16:42.008Z",
+    "user": "i2sxwmpzdmr7mzf0d",
+    "title": "Phishing Attempt - Bank KYC Update link",
+    "description": "SMS notification warning that user bank account would be blocked within 24 hours if KYC update was not verified at a given short-link.",
+    "status": "RESOLVED",
+    "riskScore": 78,
+    "threatType": "phishing",
+    "evidence": [
+      "sms_screenshot_004.jpg"
+    ],
+    "timeline": [
+      {
+        "timestamp": "2026-07-04T10:16:42.004Z",
+        "title": "SMS Scam Delivered",
+        "description": "Received SMS text message containing short URL links.",
+        "tag": "ALERT"
+      },
+      {
+        "timestamp": "2026-07-04T10:26:42.004Z",
+        "title": "Domain Checked",
+        "description": "Scanned via URL scanner. Flags domain as high-risk phishing registry. Host flagged and blacklisted.",
+        "tag": "ACTION"
+      }
+    ],
+    "callerDetails": {
+      "name": "Unknown Spammer",
+      "phone": "AD-HDFCBD",
+      "location": "Server hosted in Bucharest, RO",
+      "allegedAuthority": "Bank"
+    },
+    "connections": [
+      {
+        "source": "AD-HDFCBD SMS",
+        "target": "Phishing domain",
+        "relationship": "Promoted"
+      },
+      {
+        "source": "Bucharest Host",
+        "target": "Phishing domain",
+        "relationship": "Hosted"
+      }
+    ]
+  }
+]

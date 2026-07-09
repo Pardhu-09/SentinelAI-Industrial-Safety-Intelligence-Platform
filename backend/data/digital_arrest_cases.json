@@ -1,0 +1,331 @@
+[
+  {
+    "_id": "4wupvzpe7mra6p91i",
+    "createdAt": "2026-07-07T05:04:10.758Z",
+    "updatedAt": "2026-07-07T05:04:10.758Z",
+    "user": "i2sxwmpzdmr7mzf0d",
+    "caseId": "CASE-354087",
+    "inputData": "⚠️ **Important Security Alert**\n\nPlease stay alert...",
+    "transcript": "⚠️ **Important Security Alert**\n\nPlease stay alert and avoid responding to suspicious calls or messages. Scammers may pretend to be bank employees, government officials, delivery agents, or support teams to steal your personal information.\n\n🚫 Do not share:\n• OTPs or passwords\n• Bank/card details\n• UPI PINs\n• Personal documents\n\nAvoid clicking unknown links or installing apps suggested by strangers. Always verify information through official sources before taking action.\n\nIf you notice any suspicious activity, block and report the contact immediately.\n\nStay aware. Stay safe. 🔒\n",
+    "riskScore": 50,
+    "riskLevel": "HIGH",
+    "entities": [
+      {
+        "type": "authority",
+        "value": "Bank Security Desk",
+        "label": "Fake Bank Staff"
+      }
+    ],
+    "graphNodes": [
+      {
+        "id": "victim",
+        "label": "Victim Client (You)",
+        "type": "person",
+        "status": "safe",
+        "x": 450,
+        "y": 225
+      },
+      {
+        "id": "caller",
+        "label": "Bank Staff Impersonator",
+        "type": "person",
+        "status": "danger",
+        "x": 250,
+        "y": 150
+      },
+      {
+        "id": "entity-0",
+        "label": "Fake Bank Staff",
+        "type": "authority",
+        "status": "danger",
+        "x": 250,
+        "y": 300
+      },
+      {
+        "id": "location-default",
+        "label": "Trace Origin: Bihar/NCR Gateway",
+        "type": "location",
+        "status": "unknown",
+        "x": 650,
+        "y": 300
+      },
+      {
+        "id": "scam-network",
+        "label": "Digital Arrest Cyber Syndicate",
+        "type": "digital",
+        "status": "danger",
+        "x": 800,
+        "y": 225
+      }
+    ],
+    "graphEdges": [
+      {
+        "source": "caller",
+        "target": "victim",
+        "relationship": "Threat Coercion"
+      },
+      {
+        "source": "caller",
+        "target": "entity-0",
+        "relationship": "Claims affiliation"
+      },
+      {
+        "source": "caller",
+        "target": "location-default",
+        "relationship": "Origin trace"
+      },
+      {
+        "source": "caller",
+        "target": "scam-network",
+        "relationship": "Managed by"
+      }
+    ],
+    "aiSummary": "This conversation matches a high probability Digital Arrest Fraud pattern. The caller impersonates Bank Staff, asserts legal custody threats, and requests financial transfers.",
+    "detectedPatterns": [
+      "Credentials harvesting",
+      "Account freeze bait"
+    ],
+    "fakeAuthority": "Bank Staff",
+    "recommendedAction": "Disconnect from the video call immediately. Do not share your webcam, Aadhaar number, or transfer verification deposits. File an immediate report on cybercrime.gov.in.",
+    "timelineEvents": [
+      {
+        "time": "10:00 AM",
+        "title": "Communication Established",
+        "description": "Caller connected with the subject",
+        "tag": "safe"
+      },
+      {
+        "time": "10:02 AM",
+        "title": "Account Threat Issued",
+        "description": "Caller claimed bank accounts would be frozen immediately",
+        "tag": "warning"
+      }
+    ]
+  },
+  {
+    "_id": "l500qvcs1mra7ggna",
+    "createdAt": "2026-07-07T05:25:20.326Z",
+    "updatedAt": "2026-07-07T05:25:20.326Z",
+    "user": "i2sxwmpzdmr7mzf0d",
+    "caseId": "CASE-691324",
+    "inputData": "⚠️ **Important Security Alert**\n\nPlease stay alert...",
+    "transcript": "⚠️ **Important Security Alert**\n\nPlease stay alert and avoid responding to suspicious calls or messages. Scammers may pretend to be bank employees, government officials, delivery agents, or support teams to steal your personal information.\n\n🚫 Do not share:\n• OTPs or passwords\n• Bank/card details\n• UPI PINs\n• Personal documents\n\nAvoid clicking unknown links or installing apps suggested by strangers. Always verify information through official sources before taking action.\n\nIf you notice any suspicious activity, block and report the contact immediately.\n\nStay aware. Stay safe. 🔒\n",
+    "riskScore": 50,
+    "riskLevel": "HIGH",
+    "entities": [
+      {
+        "type": "authority",
+        "value": "Bank Security Desk",
+        "label": "Fake Bank Staff"
+      }
+    ],
+    "graphNodes": [
+      {
+        "id": "victim",
+        "label": "Victim Client (You)",
+        "type": "person",
+        "status": "safe",
+        "x": 450,
+        "y": 225
+      },
+      {
+        "id": "caller",
+        "label": "Bank Staff Impersonator",
+        "type": "person",
+        "status": "danger",
+        "x": 250,
+        "y": 150
+      },
+      {
+        "id": "entity-0",
+        "label": "Fake Bank Staff",
+        "type": "authority",
+        "status": "danger",
+        "x": 250,
+        "y": 300
+      },
+      {
+        "id": "location-default",
+        "label": "Trace Origin: Bihar/NCR Gateway",
+        "type": "location",
+        "status": "unknown",
+        "x": 650,
+        "y": 300
+      },
+      {
+        "id": "scam-network",
+        "label": "Digital Arrest Cyber Syndicate",
+        "type": "digital",
+        "status": "danger",
+        "x": 800,
+        "y": 225
+      }
+    ],
+    "graphEdges": [
+      {
+        "source": "caller",
+        "target": "victim",
+        "relationship": "Threat Coercion"
+      },
+      {
+        "source": "caller",
+        "target": "entity-0",
+        "relationship": "Claims affiliation"
+      },
+      {
+        "source": "caller",
+        "target": "location-default",
+        "relationship": "Origin trace"
+      },
+      {
+        "source": "caller",
+        "target": "scam-network",
+        "relationship": "Managed by"
+      }
+    ],
+    "aiSummary": "This conversation matches a high probability Digital Arrest Fraud pattern. The caller impersonates Bank Staff, asserts legal custody threats, and requests financial transfers.",
+    "detectedPatterns": [
+      "Credentials harvesting",
+      "Account freeze bait"
+    ],
+    "fakeAuthority": "Bank Staff",
+    "recommendedAction": "Disconnect from the video call immediately. Do not share your webcam, Aadhaar number, or transfer verification deposits. File an immediate report on cybercrime.gov.in.",
+    "timelineEvents": [
+      {
+        "time": "10:00 AM",
+        "title": "Communication Established",
+        "description": "Caller connected with the subject",
+        "tag": "safe"
+      },
+      {
+        "time": "10:02 AM",
+        "title": "Account Threat Issued",
+        "description": "Caller claimed bank accounts would be frozen immediately",
+        "tag": "warning"
+      }
+    ]
+  },
+  {
+    "_id": "66w64kolfmra7i331",
+    "createdAt": "2026-07-07T05:26:36.061Z",
+    "updatedAt": "2026-07-07T05:26:36.061Z",
+    "user": "i2sxwmpzdmr7mzf0d",
+    "caseId": "CASE-983119",
+    "inputData": "sentinel-1783399046687-107027605.wav",
+    "transcript": "Good afternoon, this is the Customs Clearance Bureau at New Delhi Airport. We have intercepted an illegal parcel booked in your name. You must transfer the clearance verification fee of fifty thousand rupees or face criminal prosecution.",
+    "riskScore": 95,
+    "riskLevel": "CRITICAL",
+    "entities": [
+      {
+        "type": "authority",
+        "value": "Customs Department",
+        "label": "Customs Officer"
+      },
+      {
+        "type": "location",
+        "value": "Customs",
+        "label": "Location: Customs"
+      }
+    ],
+    "graphNodes": [
+      {
+        "id": "victim",
+        "label": "Victim Client (You)",
+        "type": "person",
+        "status": "safe",
+        "x": 450,
+        "y": 225
+      },
+      {
+        "id": "caller",
+        "label": "Customs Agent Impersonator",
+        "type": "person",
+        "status": "danger",
+        "x": 250,
+        "y": 150
+      },
+      {
+        "id": "entity-0",
+        "label": "Customs Officer",
+        "type": "authority",
+        "status": "danger",
+        "x": 250,
+        "y": 300
+      },
+      {
+        "id": "entity-1",
+        "label": "Location: Customs",
+        "type": "location",
+        "status": "unknown",
+        "x": 650,
+        "y": 300
+      },
+      {
+        "id": "scam-network",
+        "label": "Digital Arrest Cyber Syndicate",
+        "type": "digital",
+        "status": "danger",
+        "x": 800,
+        "y": 225
+      }
+    ],
+    "graphEdges": [
+      {
+        "source": "caller",
+        "target": "victim",
+        "relationship": "Threat Coercion"
+      },
+      {
+        "source": "caller",
+        "target": "entity-0",
+        "relationship": "Claims affiliation"
+      },
+      {
+        "source": "caller",
+        "target": "entity-1",
+        "relationship": "Origin trace"
+      },
+      {
+        "source": "caller",
+        "target": "scam-network",
+        "relationship": "Managed by"
+      }
+    ],
+    "aiSummary": "This conversation matches a high probability Digital Arrest Fraud pattern. The caller impersonates Customs Agent, asserts legal custody threats, and requests financial transfers.",
+    "detectedPatterns": [
+      "Illegal custom parcel bait",
+      "Arrest threat",
+      "Psychological pressure",
+      "Money demand",
+      "Account clearing request"
+    ],
+    "fakeAuthority": "Customs Agent",
+    "recommendedAction": "Disconnect from the video call immediately. Do not share your webcam, Aadhaar number, or transfer verification deposits. File an immediate report on cybercrime.gov.in.",
+    "timelineEvents": [
+      {
+        "time": "10:00 AM",
+        "title": "Communication Established",
+        "description": "Caller connected with the subject",
+        "tag": "safe"
+      },
+      {
+        "time": "10:02 AM",
+        "title": "Customs Bait Issued",
+        "description": "Caller claimed illegal items were intercepted in a package",
+        "tag": "warning"
+      },
+      {
+        "time": "10:05 AM",
+        "title": "Legal Arrest Coercion",
+        "description": "Caller threatened immediate arrest and jail custody",
+        "tag": "danger"
+      },
+      {
+        "time": "10:10 AM",
+        "title": "Financial Demand",
+        "description": "Caller requested refundable verification deposits",
+        "tag": "danger"
+      }
+    ]
+  }
+]
